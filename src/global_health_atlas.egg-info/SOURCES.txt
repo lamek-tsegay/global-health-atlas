@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+src/global_health_atlas/__init__.py
+src/global_health_atlas/analyze.py
+src/global_health_atlas/cli.py
+src/global_health_atlas/ingest.py
+src/global_health_atlas/transform.py
+src/global_health_atlas/utils.py
+src/global_health_atlas.egg-info/PKG-INFO
+src/global_health_atlas.egg-info/SOURCES.txt
+src/global_health_atlas.egg-info/dependency_links.txt
+src/global_health_atlas.egg-info/entry_points.txt
+src/global_health_atlas.egg-info/requires.txt
+src/global_health_atlas.egg-info/top_level.txt
+tests/test_pipeline.py

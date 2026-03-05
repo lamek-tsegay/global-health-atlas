@@ -1,0 +1,2 @@
+[console_scripts]
+health-atlas = global_health_atlas.cli:main

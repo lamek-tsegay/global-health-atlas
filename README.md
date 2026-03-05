@@ -49,8 +49,6 @@ health-atlas analyze \
   2. a canonicalization step (lowercase + strip punctuation)
   3. a best-effort exact match on canonical names
 
-If you want stronger matching later, you can swap in fuzzy matching or an ISO-country-code mapping.
-
 ## License
 
 MIT
